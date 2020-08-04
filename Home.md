@@ -1,5 +1,5 @@
 # Welcome to the Icom-7300-CB-Radio-Interface wiki!
-![IMG](https://imgur.com/898xg5q)
+![IMG](https://i.imgur.com/898xg5q.jpg)
 ## Requirements:
 -Pc running preferably Linux (was made for Raspberry Pi Model b+)
 
