@@ -5,7 +5,7 @@
 
 -Node.js
 
--Icom transciever (tested with ic7300)
+-Icom transceiver (tested with ic7300)
 
 ## ________Usage________
 ### Icom transciever preperation
