@@ -1,5 +1,12 @@
 # Welcome to the Icom-7300-CB-Radio-Interface wiki!
 ![IMG](https://i.imgur.com/F7VfooB.jpg)
+
+## About:
+This is a hobby project i am making to gain knowledge of 
+serial communication.
+### Usage
+To use your Icom ic7300 as a CB radio
+
 ## Requirements:
 -Pc running preferably Linux (was made for Raspberry Pi Model b+)
 
